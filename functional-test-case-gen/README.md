@@ -1,5 +1,9 @@
 # functional-test-case-gen
 
+**Turn a feature into a traceable, executable test-case set — every expected value must point back to a line of code.**
+
+An agent skill that refuses to hand-wave. Instead of asking a model to "write 50 test cases", it enforces a gated pipeline: align on the environment, gather evidence from code, **wait for you to approve the test points**, then expand into cases. Every oracle must cite `file:line`, or be marked `UNSURE`. Ships a linter that rejects vague assertions like "displays correctly", ambiguous action verbs, and fragile selectors.
+
 > 给一个功能，产出一份**可执行、可追溯、预期结果有代码出处**的功能测试用例集。
 
 一个给 AI Agent 用的测试用例生成技能（Skill / Prompt Pack）。它不是"让模型编 50 条用例"，而是强制一条有 Gate 的流程：先对齐环境，再从代码取证，等你审批测试点，最后才展开用例。
